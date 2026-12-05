@@ -60,8 +60,6 @@ http://bt1.archive.org:6969/announce
 
 udp://announce.augrains.com:6969/announce
 
-https://tracker.augrains.com:443/announce
-
 https://tracker.vectahosting.eu:443/announce
 
 udp://t2.itrus.su:1212/announce
@@ -73,6 +71,8 @@ udp://tracker.ducks.party:1984/announce
 udp://tracker.willy.pro:6969/announce
 
 https://tracker.yume-hatsuyuki.moe:443/announce
+
+https://tracker.augrains.com:443/announce
 
 http://tracker.ipv6tracker.ru:80/announce
 
@@ -100,9 +100,9 @@ udp://tracker-udp.gbitt.info:80/announce
 
 udp://kolankoalastree.newtrackon.co.nz:1337/announce
 
-udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
-
 https://tracker.foreverpirates.co:443/announce
+
+udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 
 udp://tr4ck3r.duckdns.org:6969/announce
 
@@ -112,11 +112,13 @@ http://tracker.beeimg.com:6969/announce
 
 udp://v2.iperson.xyz:6969/announce
 
-udp://anime-tracker.aruku.kro.kr:8081/announce
+udp://tracker.bunk.im:6969/announce
+
+http://tracker.internetwarriors.net:1337/announce
 
 udp://tracker.opentrackr.org:1337/announce
 
-udp://admin.52ywp.com:6969/announce
+udp://anime-tracker.aruku.kro.kr:8081/announce
 
-http://tracker.internetwarriors.net:1337/announce
+udp://admin.52ywp.com:6969/announce
 
