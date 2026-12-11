@@ -4,8 +4,6 @@ udp://retracker.hotplug.ru:2710/announce
 
 udp://tracker.torrent.eu.org:451/announce
 
-udp://open.demonii.com:1337/announce
-
 udp://tracker.qu.ax:6969/announce
 
 udp://evan.im:6969/announce
@@ -17,6 +15,8 @@ udp://seedpeer.net:6969/announce
 udp://torrent.tracker.durukanbal.com:6969/announce
 
 http://wegkxfcivgx.ydns.eu:80/announce
+
+http://tracker.23794.top:6969/announce
 
 http://tracker.renfei.net:8080/announce
 
@@ -52,8 +52,6 @@ udp://discover.curiousfacts.blog:6969/announce
 
 udp://tracker.evergarden.uk:1914/announce
 
-http://tracker.23794.top:6969/announce
-
 https://t.213891.xyz:443/announce
 
 http://bt1.archive.org:6969/announce
@@ -74,19 +72,23 @@ http://tracker.ipv6tracker.ru:80/announce
 
 http://tracker.mywaifu.best:6969/announce
 
+udp://open.demonii.com:1337/announce
+
 http://tracker.dhitechnical.com:6969/announce
 
 udp://open.ftorrent.com:443/announce
+
+udp://tracker.nyaa.net:6969/announce
 
 https://tracker.yume-hatsuyuki.moe:443/announce
 
 https://tracker.qingwapt.org:443/announce
 
+https://tracker.vectahosting.eu:443/announce
+
 udp://tracker.dler.com:6969/announce
 
 http://bt2.archive.org:6969/announce
-
-udp://tracker.nyaa.net:6969/announce
 
 udp://su-data.com:6969/announce
 
@@ -103,8 +105,6 @@ udp://tracker.okade.pro:1337/announce
 https://tracker.augrains.com:443/announce
 
 udp://tracker.alt.cx:6969/announce
-
-https://tracker.vectahosting.eu:443/announce
 
 http://echostar.ddnsfree.com:8080/announce
 
@@ -123,4 +123,6 @@ http://tracker.beeimg.com:6969/announce
 http://tracker.internetwarriors.net:1337/announce
 
 udp://tracker.opentrackr.org:1337/announce
+
+udp://opentracker2.lain.moscow:6969/announce
 
