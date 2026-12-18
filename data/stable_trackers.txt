@@ -86,11 +86,11 @@ https://004430.xyz:443/announce
 
 udp://tracker.cn.nyaa.net:6969/announce
 
+udp://tracker.okade.pro:1337/announce
+
 http://tracker.ipv6tracker.ru:80/announce
 
 udp://open.demonii.com:1337/announce
-
-udp://tracker.okade.pro:1337/announce
 
 https://tracker.yume-hatsuyuki.moe:443/announce
 
@@ -127,8 +127,6 @@ http://tracker.beeimg.com:6969/announce
 http://tracker.internetwarriors.net:1337/announce
 
 udp://tr4ck3r.duckdns.org:6969/announce
-
-udp://v2.iperson.xyz:6969/announce
 
 udp://opentracker2.lain.moscow:6969/announce
 
