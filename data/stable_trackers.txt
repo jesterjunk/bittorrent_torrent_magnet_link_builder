@@ -84,15 +84,13 @@ https://004430.xyz:443/announce
 
 http://bt1.archive.org:6969/announce
 
+https://tracker.foreverpirates.co:443/announce
+
 udp://tracker.cn.nyaa.net:6969/announce
 
 http://tracker.ipv6tracker.ru:80/announce
 
 udp://open.demonii.com:1337/announce
-
-https://tracker.foreverpirates.co:443/announce
-
-udp://tracker.torrents.observer:80/announce
 
 https://tracker.yume-hatsuyuki.moe:443/announce
 
@@ -112,13 +110,15 @@ udp://tracker.ixuexi.click:6969/announce
 
 http://bt2.archive.org:6969/announce
 
-https://tracker.nekomi.cn:443/announce
-
 http://echostar.ddnsfree.com:8080/announce
+
+https://tracker.nekomi.cn:443/announce
 
 https://tracker.augrains.com:443/announce
 
 udp://tracker.bunk.im:6969/announce
+
+udp://tracker.torrents.observer:80/announce
 
 http://tracker.internetwarriors.net:1337/announce
 
