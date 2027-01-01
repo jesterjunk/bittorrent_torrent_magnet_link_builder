@@ -8,6 +8,8 @@ udp://tracker.torrent.eu.org:451/announce
 
 http://tracker.mywaifu.best:6969/announce
 
+udp://open.demonii.com:1337/announce
+
 udp://tracker.tryhackx.org:6969/announce
 
 udp://tracker.qu.ax:6969/announce
@@ -74,7 +76,7 @@ http://tracker.23794.top:6969/announce
 
 udp://open.ftorrent.com:443/announce
 
-https://tracker.vectahosting.eu:443/announce
+udp://tracker.okade.pro:1337/announce
 
 udp://tracker.dler.com:6969/announce
 
@@ -84,15 +86,11 @@ udp://seedpeer.net:6969/announce
 
 udp://tracker.cn.nyaa.net:6969/announce
 
-udp://tracker.okade.pro:1337/announce
-
 https://tracker.yume-hatsuyuki.moe:443/announce
 
 udp://su-data.com:6969/announce
 
 http://tracker.ipv6tracker.ru:80/announce
-
-udp://open.demonii.com:1337/announce
 
 udp://ns575949.ip-51-222-82.net:6969/announce
 
@@ -107,6 +105,8 @@ https://tracker.pmman.tech:443/announce
 http://taciturn-shadow.spb.ru:6969/announce
 
 https://tracker.qingwapt.org:443/announce
+
+https://tracker.vectahosting.eu:443/announce
 
 udp://tracker.bunk.im:6969/announce
 
